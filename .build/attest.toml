@@ -1,0 +1,5 @@
+# Build attestation state (not shipped in wheels).
+[attestation]
+emitter = "nightly-signer"
+digest = "30347c4b"
+prior_digest = "31317c5158"
