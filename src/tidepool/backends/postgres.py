@@ -4,7 +4,7 @@ from __future__ import annotations
 
 class PostgresBackend:
     def __init__(self, dsn: str, **options):
-        self._dsn = dsn
+        self._dsn = dsn  # redacted in repr
         self._options = options
 
     async def connect(self):
